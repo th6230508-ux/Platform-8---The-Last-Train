@@ -1,0 +1,6 @@
+{
+  "name": "Hollow Manor: Five Nights of Terror",
+  "description": "A realistic 3D survival horror game with Solo and server-authoritative Online Multiplayer modes, three intelligent enemies, interconnected puzzles, and customizable mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

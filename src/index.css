@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #06070a;
+    color: #e7e5e4;
+    font-family: var(--font-sans);
+    overscroll-behavior: none;
+    touch-action: none;
+  }
+}
+
+/* Custom horror scrollbar for lobby chat & lists */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(12, 13, 18, 0.8);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 28, 28, 0.5);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(185, 28, 28, 0.8);
+}
+
+@keyframes subtleFlicker {
+  0%, 100% { opacity: 0.96; }
+  45% { opacity: 0.92; }
+  47% { opacity: 0.72; }
+  49% { opacity: 0.98; }
+  82% { opacity: 0.94; }
+  84% { opacity: 0.78; }
+}
+
+.horror-flicker {
+  animation: subtleFlicker 7s infinite;
+}
